@@ -77,3 +77,17 @@ UDP
 ```
 udp
 ```
+
+bashrc
+```
+alias dy="cd ~/colcon_ws && colcon build --packages-select && source install/setup.bash && ros2 launch dynamixel_hardware_interface dynamixel_hardware.launch.py"
+alias ik="cd ~/colcon_ws && colcon build --packages-select ik_walk && source install/setup.bash && ros2 run ik_walk ik_walk"
+alias tu="cd ~/colcon_ws && colcon build --packages-select tune_walk && source install/setup.bash && ros2 run tune_walk tune_walk"
+alias imu="cd ~/colcon_ws && colcon build --packages-select ebimu && source install/setup.bash && ros2 launch ebimu e2box_imu_9dofv4.launch.py"
+alias mo="cd ~/projects/Humanoid-Motion-Teacher && source /opt/ros/jazzy/setup.bash && ./build/Humanoid_Motion_Teacher"
+alias vision="cd ~/colcon_ws && colcon build --packages-select robot_vision && source install/setup.bash && ros2 launch robot_vision robot_vision.launch.py"
+alias insta="cd ~/colcon_ws && colcon build --packages-select insta360_usb_cam && source install/setup.bash && ros2 launch insta360_usb_cam usb_cam.launch.py"
+alias locali="cd ~/colcon_ws && colcon build --packages-select localization && source install/setup.bash && ros2 launch localization localization.launch.py"
+alias na="cd ~/colcon_ws && colcon build --packages-select robit_navigation && source install/setup.bash && ros2 launch robit_navigation robot.launch.py "
+```
+
