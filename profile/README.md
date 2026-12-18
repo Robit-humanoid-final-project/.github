@@ -82,6 +82,10 @@ pitch roll 보정 vision
 ```
 vision_c
 ```
+humanoid interface build
+```
+hu
+```
 bashrc
 ```
 alias dy="cd ~/colcon_ws && colcon build --packages-select && source install/setup.bash && ros2 launch dynamixel_hardware_interface dynamixel_hardware.launch.py"
