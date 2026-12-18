@@ -86,6 +86,10 @@ humanoid interface build
 ```
 hu
 ```
+gc, ta, na, vision, insta 한번에 켜기
+```
+launch
+```
 bashrc
 ```
 alias dy="cd ~/colcon_ws && colcon build --packages-select && source install/setup.bash && ros2 launch dynamixel_hardware_interface dynamixel_hardware.launch.py"
