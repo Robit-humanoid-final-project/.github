@@ -65,7 +65,7 @@ na
 
 task planner
 ```
-taalias na="cd ~/colcon_ws && colcon build --packages-select robit_navigation && source install/setup.bash && ros2 launch robit_navigation robot.launch.py "
+ta
 
 ```
 
@@ -78,7 +78,10 @@ UDP
 ```
 udp
 ```
-
+pitch roll 보정 vision 
+```
+vision_c
+```
 bashrc
 ```
 alias dy="cd ~/colcon_ws && colcon build --packages-select && source install/setup.bash && ros2 launch dynamixel_hardware_interface dynamixel_hardware.launch.py"
